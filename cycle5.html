@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cycle 5 — Due Diligence Control Centre · Arzani 6-Cycle Seller Journey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="site-title">
+      <h1>Arzani – 6-Cycle Seller Journey</h1>
+      <nav class="nav-cycle">
+        <a href="cycle1.html">Cycle 1</a>
+        <a href="cycle2.html">Cycle 2</a>
+        <a href="cycle3.html">Cycle 3</a>
+        <a href="cycle4.html">Cycle 4</a>
+        <a class="active" href="cycle5.html">Cycle 5</a>
+        <a href="cycle6.html">Cycle 6</a>
+      </nav>
+    </div>
+    <div class="progress-track">
+      <div class="progress-step completed">
+        <span>Cycle 1</span>
+        <strong>Kickoff &amp; Readiness</strong>
+      </div>
+      <div class="progress-step completed">
+        <span>Cycle 2</span>
+        <strong>Materials &amp; Data Room</strong>
+      </div>
+      <div class="progress-step completed">
+        <span>Cycle 3</span>
+        <strong>Market Outreach &amp; NDA Control</strong>
+      </div>
+      <div class="progress-step completed">
+        <span>Cycle 4</span>
+        <strong>Offers &amp; Heads of Terms</strong>
+      </div>
+      <div class="progress-step active">
+        <span>Cycle 5</span>
+        <strong>Due Diligence Control Centre</strong>
+        <small>Master DD requests, red flags, and activity analytics.</small>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 6</span>
+        <strong>Docs, Completion &amp; Handover</strong>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section>
+        <h2>Cycle Overview</h2>
+        <p>Cycle 5 centralises financial, legal, tax, commercial, tech, and HR diligence. Arzani keeps everyone aligned with burndown dashboards and activity analytics for negotiation leverage.</p>
+        <div class="status-chips">
+          <div class="status-chip" data-state="not-started">Not started</div>
+          <div class="status-chip" data-state="in-progress">In progress</div>
+          <div class="status-chip" data-state="waiting">Waiting on buyer</div>
+          <div class="status-chip" data-state="blocked">Blocked</div>
+          <div class="status-chip" data-state="done">Done</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Goal</h2>
+        <p>Run structured diligence without chaos, ensuring critical requests are met, red flags mitigated or priced, and confirmatory calls concluded.</p>
+      </section>
+
+      <section>
+        <h2>What We Collect</h2>
+        <div class="grid-two">
+          <div>
+            <h3>Buyer requests</h3>
+            <ul>
+              <li>DD lists mapped automatically to the Data Room index.</li>
+              <li>Secure VDR Q&amp;A threads and red-flag responses.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Third-party reports</h3>
+            <ul>
+              <li>Quality of earnings, tax diligence, tech/code reviews, ESG assessments.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Automations</h2>
+        <ul>
+          <li>Auto-match diligence requests to existing documents with gap alerts.</li>
+          <li>Answer templates featuring safe legal phrasing and approval workflow (Legal/Finance).</li>
+          <li>Activity analytics showing buyer focus areas for negotiation leverage.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Outputs</h2>
+        <ul>
+          <li>Due diligence burndown dashboard per stream.</li>
+          <li>Red-flag tracker with mitigation/pricing owners.</li>
+          <li>Weekly buyer/seller digest summarising progress and blockers.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Done Criteria</h2>
+        <ul>
+          <li>All critical requests answered.</li>
+          <li>Red flags mitigated or reflected in price/terms.</li>
+          <li>Confirmatory diligence calls complete.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Notifications</h2>
+        <ul>
+          <li><strong>New DD request</strong> by stream with SLA timers.</li>
+          <li><strong>Critical gap</strong> alerts (e.g., lease consent missing).</li>
+          <li><strong>Buyer completed Tech DD</strong> style milestone notifications.</li>
+        </ul>
+      </section>
+    </article>
+
+    <aside class="activity-feed">
+      <section>
+        <h2>Activity Feed</h2>
+        <div class="activity-item">
+          <time>Today 07:50</time>
+          <p>Finance uploaded cash reconciliation supporting Q2 variance analysis.</p>
+        </div>
+        <div class="activity-item">
+          <time>Wed 16:40</time>
+          <p>Legal approved template response for change-of-control clause queries.</p>
+        </div>
+        <div class="activity-item">
+          <time>Tue 13:05</time>
+          <p>@CTO scheduled confirmatory tech deep-dive for Friday.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Approvals &amp; Files</h2>
+        <div class="activity-item">
+          <p><span class="badge">Pending</span> QoE draft sign-off.</p>
+        </div>
+        <div class="activity-item">
+          <p><span class="badge">Closed</span> Red-flag: contract assignment risk priced at £120k holdback.</p>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Cross-cutting</h4>
+        <p>Diligence responses inherit watermarking and download gates. Messaging threads embed directly alongside each request for context-rich collaboration.</p>
+      </div>
+      <div>
+        <h4>Data model</h4>
+        <p><code>DiligenceRequest</code> objects track stream, status, SLA, and folder references, while <code>CompletionItem</code> prep begins in the background.</p>
+      </div>
+      <div>
+        <h4>Notification Policy</h4>
+        <p>Critical path requests trigger instant push; sellers can aggregate routine Q&amp;A updates into daily digests.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
