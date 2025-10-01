@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arzani – 6-Cycle Seller Journey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="site-title">
+      <h1>Arzani – 6-Cycle Seller Journey</h1>
+      <nav class="nav-cycle">
+        <a href="cycle1.html">Cycle 1</a>
+        <a href="cycle2.html">Cycle 2</a>
+        <a href="cycle3.html">Cycle 3</a>
+        <a href="cycle4.html">Cycle 4</a>
+        <a href="cycle5.html">Cycle 5</a>
+        <a href="cycle6.html">Cycle 6</a>
+      </nav>
+    </div>
+    <div class="progress-track">
+      <div class="progress-step">
+        <span>Cycle 1</span>
+        <strong>Kickoff &amp; Readiness</strong>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 2</span>
+        <strong>Materials &amp; Data Room</strong>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 3</span>
+        <strong>Market Outreach &amp; NDA Control</strong>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 4</span>
+        <strong>Offers &amp; Heads of Terms</strong>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 5</span>
+        <strong>Due Diligence Control Centre</strong>
+      </div>
+      <div class="progress-step">
+        <span>Cycle 6</span>
+        <strong>Docs, Completion &amp; Handover</strong>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <section>
+        <h2>Arzani Seller Journey</h2>
+        <p>This streamlined, app-ready journey guides founders and shareholders through every stage of a £500k–£10m exit. Valuation and deal framing are automated by Arzani AI and therefore omitted from the user flow. Each cycle is monitored weekly with fresh connector data, risk linting, and digest notifications.</p>
+      </section>
+
+      <section>
+        <h2>Weekly Rhythm</h2>
+        <ul>
+          <li>Every cycle refreshes with connector pulls, linting, and digest summaries.</li>
+          <li>Status chips track state (<em>Not started</em>, <em>In progress</em>, <em>Waiting on buyer</em>, <em>Blocked</em>, <em>Done</em>).</li>
+          <li>Right-rail activity feeds consolidate events, comments, file drops, and approvals.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Data Model Overview</h2>
+        <div class="grid-two">
+          <div>
+            <h3>Core Entities</h3>
+            <ul>
+              <li><code>Deal{id, company_id, stage, target_dates, advisors[], buyers[]}</code></li>
+              <li><code>Artifact{id, type, cycle_id, url, version, owner, approvals[]}</code></li>
+              <li><code>Task{id, cycle_id, assignee, due_date, status, sla}</code></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Buyer &amp; Offer</h3>
+            <ul>
+              <li><code>Buyer{id, type, contact, nda_status, kyc_status, access_scopes[]}</code></li>
+              <li><code>Offer{id, buyer_id, gross_price, structure, conditions, confidence, notes}</code></li>
+              <li><code>DiligenceRequest{id, stream, folder_ref, status, priority}</code></li>
+              <li><code>CompletionItem{id, type, counterparty, status}</code></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <aside class="activity-feed">
+      <section>
+        <h2>Global Notifications</h2>
+        <div class="activity-item">
+          <p>Default delivery: in-app + email digests. Critical path items dispatch instant push notifications.</p>
+        </div>
+        <div class="activity-item">
+          <p>Sellers can snooze or aggregate alerts by cycle. Advisors subscribe per stream (Finance, Legal, Tech, HR, Commercial).</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Quick Actions</h2>
+        <div class="activity-item">
+          <p><span class="badge">Export</span> PDF journey summary</p>
+        </div>
+        <div class="activity-item">
+          <p><span class="badge">Export</span> Data Room index</p>
+        </div>
+        <div class="activity-item">
+          <p><span class="badge">Export</span> IOI comparison table</p>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>Security</h4>
+        <p>Compliance by design: PII minimisation, watermarking, access expiry, and download gates apply across the platform.</p>
+      </div>
+      <div>
+        <h4>Collaboration</h4>
+        <p>Secure messaging supports file attachments and @mentions scoped per cycle to keep teams aligned.</p>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <p>Advisors and sellers receive weekly check-ins from Arzani support with recommendations based on readiness scores and buyer analytics.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
